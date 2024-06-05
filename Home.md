@@ -46,8 +46,8 @@ After filling in all the required details, click the "Generate Front Page" butto
 **Q: I'm unable to select the subject or teacher's name for Modern Office Management and Secretarial Practice (MOMSP) branch when choosing the 5th or 6th semester. Why is that?**  
 A: The Modern Office Management and Secretarial Practice (MOMSP) branch has only 4 semesters. Therefore, when selecting the 5th or 6th semester, there are no subjects or teacher names available for selection.
 
-**Q: I'm facing a similar issue with the Post Graduate Diploma in Computer Application (PGDCA) branch. Why can't I select subjects or teachers for the 2nd semester?**  
-A: The Post Graduate Diploma in Computer Application (PGDCA) branch comprises only 2 semesters. Therefore, when selecting the 2nd semester, there are no subjects or teacher names available for selection.
+**Q: I'm facing a similar issue with the Post Graduate Diploma in Computer Application (PGDCA) branch. Why can't I select subjects or teachers for the more than 2 semesters?**  
+A: The Post Graduate Diploma in Computer Application (PGDCA) branch comprises only 2 semesters. Therefore, when selecting the more than 2 semester, there are no subjects or teacher names available for selection.
 
 **Q: Can I use the Front Page Generator for any academic institution?**  
 A: The Front Page Generator is specifically designed for use by students at Feroze Gandhi Polytechnic. It may not be suitable for other academic institutions.
