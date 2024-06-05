@@ -10,6 +10,7 @@ Welcome to the Front Page Generator Wiki! This is your go-to resource for all th
 4. [Troubleshooting](#troubleshooting)
 5. [Video Tutorial](#video-tutorial)
 6. [Screenshots](#screenshots)
+7. [Footer](#footer)
 
 ## Getting Started
 
@@ -40,6 +41,14 @@ After filling in all the required details, click the "Generate Front Page" butto
 
 ## FAQs
 
+### Branch-Specific FAQs
+
+**Q: I'm unable to select the subject or teacher's name for Modern Office Management and Secretarial Practice (MOMSP) branch when choosing the 5th or 6th semester. Why is that?**  
+A: The Modern Office Management and Secretarial Practice (MOMSP) branch has only 4 semesters. Therefore, when selecting the 5th or 6th semester, there are no subjects or teacher names available for selection.
+
+**Q: I'm facing a similar issue with the Post Graduate Diploma in Computer Application (PGDCA) branch. Why can't I select subjects or teachers for the 2nd semester?**  
+A: The Post Graduate Diploma in Computer Application (PGDCA) branch comprises only 2 semesters. Therefore, when selecting the 2nd semester, there are no subjects or teacher names available for selection.
+
 **Q: Can I use the Front Page Generator for any academic institution?**  
 A: The Front Page Generator is specifically designed for use by students at Feroze Gandhi Polytechnic. It may not be suitable for other academic institutions.
 
@@ -65,9 +74,14 @@ Check out this video tutorial for a step-by-step guide on how to use the Front P
 
 Here are some screenshots showcasing the Front Page Generator in action:
 
-![Screenshot 1](ss1.png)
-![Screenshot 2](ss2.png)
-## Contributing
+![Screenshot 1](/path/to/screenshot1.png)
+![Screenshot 2](/path/to/screenshot2.png)
 
-We welcome contributions to the Front Page Generator Wiki! If you have any tips, guides, or FAQs to add, feel free to submit a pull request with your changes.
+## Footer
 
+Thank you for visiting the Front Page Generator Wiki! We hope you found the information helpful. If you have any further questions, suggestions, or feedback, please don't hesitate to reach out to us.
+
+- For technical support or assistance, contact the developer at hardikfgp@gmail.com.
+- To contribute to the project or report issues, visit the [GitHub repository](https://github.com/yourusername/Front-Page-Generator).
+
+Happy generating!
