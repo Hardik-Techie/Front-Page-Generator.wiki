@@ -71,4 +71,3 @@ Here are some screenshots showcasing the Front Page Generator in action:
 
 We welcome contributions to the Front Page Generator Wiki! If you have any tips, guides, or FAQs to add, feel free to submit a pull request with your changes.
 
-Happy generating!
